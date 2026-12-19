@@ -84,7 +84,7 @@ Users are responsible for checking formulas, source records, tax treatment and o
 
 Feedback, reproducible bug reports and suggestions are welcome. Please describe the workbook version, the relevant worksheet, the steps to reproduce the issue and the expected versus actual result. Do not include confidential business or personal data in an issue.
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md), [SECURITY.md](./SECURITY.md), and the [workbook test plan](./docs/WORKBOOK_TEST_PLAN.md). External contributions remain restricted until a project licence is selected and added.
+See [CONTRIBUTING.md](./CONTRIBUTING.md), [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md), [SUPPORT.md](./SUPPORT.md), [SECURITY.md](./SECURITY.md), the [workbook test plan](./docs/WORKBOOK_TEST_PLAN.md), and the [release checklist](./docs/RELEASE_CHECKLIST.md). Maintainer preparation for the OpenAI programme is documented in [Codex for OSS readiness](./docs/CODEX_FOR_OSS_READINESS.md). External contributions remain restricted until a project licence is selected and added.
 
 
 ## Development demo workbook
