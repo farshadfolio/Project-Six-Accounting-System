@@ -84,7 +84,7 @@ Users are responsible for checking formulas, source records, tax treatment and o
 
 Feedback, reproducible bug reports and suggestions are welcome. Please describe the workbook version, the relevant worksheet, the steps to reproduce the issue and the expected versus actual result. Do not include confidential business or personal data in an issue.
 
-Contribution guidance and licensing information will be added before the project opens for external contributions.
+See [CONTRIBUTING.md](./CONTRIBUTING.md), [SECURITY.md](./SECURITY.md), and the [workbook test plan](./docs/WORKBOOK_TEST_PLAN.md). External contributions remain restricted until a project licence is selected and added.
 
 
 ## Development demo workbook
@@ -93,7 +93,7 @@ A Stage 5 development demo workbook has been added for review:
 
 - [Download PROJECT_SIX_DEMO_PREVIEW.xlsx](./PROJECT_SIX_DEMO_PREVIEW.xlsx)
 
-**Preview status:** This is a development preview, not a stable release. The workbook is still subject to functional testing and a complete privacy review. Do not use it for live business accounting, statutory filing or financial decisions. The repository is currently private; the file is not yet being presented as a public release.
+**Preview status:** This is a development preview, not a stable release. It has not passed the complete Excel functional test plan or final privacy review. Do not use it for live business accounting, statutory filing or financial decisions. The repository remains private while these release gates are completed.
 
 ## Licence
 
