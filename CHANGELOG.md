@@ -16,6 +16,9 @@ The project is currently in pre-release development. Entries should describe cha
 
 ### Added
 - Initial project README documenting scope, status, roadmap, compatibility and data-protection guidance.
+- Security, support and community conduct guidance.
+- Workbook test plan, preliminary privacy review and release checklist.
+- Internal Codex for OSS application-readiness notes.
 
 ## Release history
 
