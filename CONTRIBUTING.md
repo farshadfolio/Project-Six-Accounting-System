@@ -1,6 +1,6 @@
 # Contributing to Project Six
 
-Thank you for taking an interest in Project Six. The project is under active development, and contribution guidance may evolve as the workbook and repository mature.
+Thank you for taking an interest in Project Six. Please follow the [Code of Conduct](./CODE_OF_CONDUCT.md) and read [Support](./SUPPORT.md) guidance before opening a discussion. The project is under active development, and contribution guidance may evolve as the workbook and repository mature.
 
 ## Before contributing
 
