@@ -86,6 +86,15 @@ Feedback, reproducible bug reports and suggestions are welcome. Please describe 
 
 Contribution guidance and licensing information will be added before the project opens for external contributions.
 
+
+## Development demo workbook
+
+A Stage 5 development demo workbook has been added for review:
+
+- [Download PROJECT_SIX_DEMO_PREVIEW.xlsx](./PROJECT_SIX_DEMO_PREVIEW.xlsx)
+
+**Preview status:** This is a development preview, not a stable release. The workbook is still subject to functional testing and a complete privacy review. Do not use it for live business accounting, statutory filing or financial decisions. The repository is currently private; the file is not yet being presented as a public release.
+
 ## Licence
 
 No open-source licence has been applied yet. A licence will be added after confirming that the workbook, included assets, templates and any embedded code can legally be redistributed under the selected terms.
