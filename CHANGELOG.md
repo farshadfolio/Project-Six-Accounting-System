@@ -6,6 +6,10 @@ The project is currently in pre-release development. Entries should describe cha
 
 ## [Unreleased]
 
+### Added
+- Added a repository-level MIT licence for maintainer-owned original Project Six material.
+- Updated licensing notes and README to explain licence scope and third-party rights.
+
 ### Planned
 - Complete unit-cost, sales-cost and cost-of-goods-sold integration.
 - Complete the invoice-entry workflow.
@@ -13,12 +17,6 @@ The project is currently in pre-release development. Entries should describe cha
 - Complete gross profit analysis and the profit and loss report.
 - Build and validate the management dashboard.
 - Perform end-to-end workbook testing and prepare a stable release.
-
-### Added
-- Initial project README documenting scope, status, roadmap, compatibility and data-protection guidance.
-- Security, support and community conduct guidance.
-- Workbook test plan, preliminary privacy review and release checklist.
-- Internal Codex for OSS application-readiness notes.
 
 ## Release history
 
