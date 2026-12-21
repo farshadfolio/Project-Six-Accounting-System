@@ -52,7 +52,7 @@ Do not invent stars, downloads, users, contributors, adoption, external dependen
 
 ## Current assessment
 
-Project Six has a clear scope and a primary maintainer, but the repository has been newly created and is currently private. Broad adoption and meaningful external usage have not been established. The workbook still needs full Excel functional testing, final privacy review, and a licence/third-party rights review.
+Project Six has a clear scope and a primary maintainer. A repository-level MIT licence has been added for original material the maintainer is entitled to license, but the repository is still private. Broad adoption and meaningful external usage have not been established. The workbook still needs full Excel functional testing and final privacy/history review; third-party assets, if any, must retain their applicable rights and notices.
 
 The project may be submitted if it meets the live form requirements, but its present evidence base is weak relative to the programme's stated focus on active, widely used or ecosystem-important open-source projects. No selection probability can be responsibly estimated.
 
