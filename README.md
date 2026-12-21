@@ -84,8 +84,7 @@ Users are responsible for checking formulas, source records, tax treatment and o
 
 Feedback, reproducible bug reports and suggestions are welcome. Please describe the workbook version, the relevant worksheet, the steps to reproduce the issue and the expected versus actual result. Do not include confidential business or personal data in an issue.
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md), [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md), [SUPPORT.md](./SUPPORT.md), [SECURITY.md](./SECURITY.md), the [workbook test plan](./docs/WORKBOOK_TEST_PLAN.md), and the [release checklist](./docs/RELEASE_CHECKLIST.md). Maintainer preparation for the OpenAI programme is documented in [Codex for OSS readiness](./docs/CODEX_FOR_OSS_READINESS.md). External contributions remain restricted until a project licence is selected and added.
-
+See [CONTRIBUTING.md](./CONTRIBUTING.md), [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md), [SUPPORT.md](./SUPPORT.md), [SECURITY.md](./SECURITY.md), the [workbook test plan](./docs/WORKBOOK_TEST_PLAN.md), and the [release checklist](./docs/RELEASE_CHECKLIST.md). Maintainer preparation for the OpenAI programme is documented in [Codex for OSS readiness](./docs/CODEX_FOR_OSS_READINESS.md).
 
 ## Development demo workbook
 
@@ -97,4 +96,4 @@ A Stage 5 development demo workbook has been added for review:
 
 ## Licence
 
-No open-source licence has been applied yet. A licence will be added after confirming that the workbook, included assets, templates and any embedded code can legally be redistributed under the selected terms.
+The original Project Six material covered by this repository's [MIT License](./LICENSE) is licensed under the MIT terms. Third-party materials, if any, remain subject to their own licences and permissions. See [LICENSING.md](./LICENSING.md) for scope and rights notes.
